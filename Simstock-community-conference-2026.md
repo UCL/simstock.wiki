@@ -1,5 +1,5 @@
 
-[![alt text](https://github.com/user-attachments/assets/c8d7e62d-5ea1-44e2-b280-c3b6ad15f860)](https://github.com/UCL/simstock/wiki/Simstock-community-conference-2026/)
+[![alt text](https://github.com/user-attachments/assets/c8d7e62d-5ea1-44e2-b280-c3b6ad15f860)](https://liveuclac-my.sharepoint.com/:v:/g/personal/zcapamr_ucl_ac_uk/IQAQkpRIQ-V7Q4XShrn2FzHmAXQrl4krC9LYmoo-omTkQP4?e=PMrv6w&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 
 Following the Simstock community conference, we will post the recordings of the talks here, along with the bios of the speakers. We will also post a summary of the outputs from the community mapping, development plan and feedback sessions.
