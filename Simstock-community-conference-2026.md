@@ -1,3 +1,5 @@
+Thank you to all of those who joined the first Simstock conference! We were delighted to connect with the Simstock community and hear how it is being used to support impactful research around the world. Please see below for the highlights from the day.
+
 # Community project showcase
 We had 4 speakers in the community project showcase. Their bios and recordings of their talks can be found below.
 
