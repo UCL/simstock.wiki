@@ -17,10 +17,10 @@ Claudia Laveglia is a Building Engineer and Architect, holding a Master's degree
 ## Professor Rajan Rawal
 Rajan Rawal is a Professor at CEPT University and a senior advisor at the Center for Advanced Research in Building Science and Energy (CARBSE), CEPT Research and Development Foundation (CRDF). His work spans passive design strategies, net-zero energy buildings and communities, urban microclimates, human thermoregulation, and adaptive thermal comfort.
 
-[![alt text](https://github.com/user-attachments/assets/19298347-3682-4933-bf48-3d98fd5357e0)](https://liveuclac-my.sharepoint.com/:v:/g/personal/zcapamr_ucl_ac_uk/IQAQkpRIQ-V7Q4XShrn2FzHmAXQrl4krC9LYmoo-omTkQP4?e=PMrv6w&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+[![alt text](https://github.com/user-attachments/assets/19298347-3682-4933-bf48-3d98fd5357e0)](https://liveuclac-my.sharepoint.com/:v:/g/personal/zcapamr_ucl_ac_uk/IQAMCU84ApPvS4BPpH6atLYyAdPYO9yvK1rCgFHW_VVMySU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4gPB9X)
 
 
-# Bushra Hasan
+## Bushra Hasan
 Bushra Hasan is an architect specialising in environmental design and building performance, based in the UAE. Bushra has more than four years of architectural practice, mainly in India and also remotely with H-Architects in Belgium. That work covered office, industrial, residential and institutional projects, up to a 100-acre university masterplan. Wanting to understand how buildings actually perform, Bushra went on to an MSc in Environmental Design and Engineering at UCL, which she completed with Distinction. There she worked on energy modelling, retrofit decarbonisation and overheating analysis, and first used SimStock on the Urban Building Energy Modelling module. Bushra holds LEED Green Associate and IGBC AP accreditations and is working towards LEED AP BD+C and Estidama PQP. She also volunteers as a researcher with the Net Zero Tracker at Oxford Net Zero, and was recently selected for the YNA programme within the Global Youth Climate Training Programme (GYCT 2026). Bushra is most interested in how urban-scale modelling can support decarbonisation and climate policy in fast-growing cities.
 
 Recording coming soon.
